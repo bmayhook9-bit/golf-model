@@ -1,8 +1,8 @@
-# Golf shortlist - 2026-11-24
+# Golf shortlist - 2026-12-01
 
-Prices: `prices_20261119T1944.csv` (122h old) · ISN model: `2026-11-16_rsm-classic.csv`
+Prices: `prices_20261126T1629.csv` (105h old) · ISN model: `2026-11-16_rsm-classic.csv`
 
-**Warning: prices are 122 hours old** - the Mac snapshot probably didn't run. Check prices before betting.
+**Warning: prices are 105 hours old** - the Mac snapshot probably didn't run. Check prices before betting.
 
 No pre-tournament PGA Tour or DP World Tour win markets in this snapshot (markets usually open early in the week).
 
@@ -12,19 +12,19 @@ No pre-tournament PGA Tour or DP World Tour win markets in this snapshot (market
 |---|---|---|---|---|---|---|---|
 | 1 | Michael Brennan | 3.8% | 26.6 | 12% | - | 27 / 1 / 13 | class (rating), won in last 3, top 5s in last 5 |
 | 2 | Blades Brown | 3.4% | 29.8 | 11% | - | MC / 4 / 1 | class (rating), top 5s in last 5, won in last 3 |
-| 3 | Jackson Koivun | 3.1% | 32.8 | 13% | - | 5 / MC / 21 | class (rating), top 5s in last 5, top 5 last start |
+| 3 | Jackson Koivun | 3.0% | 32.8 | 13% | - | 5 / MC / 21 | class (rating), top 5s in last 5, top 5 last start |
 | 4 | Michael Thorbjornsen | 2.9% | 34.8 | 12% | - | 2 / 33 / 37 | class (rating), top 5s in last 5, top 5 last start |
-| 5 | Ben James | 2.7% | 37.2 | 11% | - | 27 / 2 / 16 | class (rating), top 5s in last 5 |
-| 6 | Doug Ghim | 2.6% | 38.3 | 11% | - | 15 / 35 / 6 | class (rating), top 5s in last 5 |
-| 7 | Keith Mitchell | 2.5% | 40.1 | 10% | - | 35 / 8 / 2 | class (rating), top 5s in last 5 |
-| 8 | Austin Smotherman | 2.3% | 44.2 | 7% | - | MC / 7 / 1 | class (rating), top 5s in last 5, won in last 3 |
-| 9 | Marco Penge | 2.2% | 45.5 | 8% | - | 1 / 63 / MC | class (rating), won in last 3, top 5s in last 5 |
-| 10 | Maverick McNealy | 2.2% | 45.8 | 9% | - | 15 / 59 / MC | class (rating) |
-| 11 | Ben Kohles | 2.2% | 46.0 | 10% | - | 35 / 2 / 25 | class (rating), top 5s in last 5 |
-| 12 | J.T. Poston | 2.2% | 46.4 | 8% | - | 21 / 5 / 22 | class (rating), top 5s in last 5, good course history |
-| 13 | Jordan Smith | 2.2% | 46.4 | 9% | - | 45 / 7 / 8 | class (rating), top 5s in last 5 |
-| 14 | Andrew Novak | 1.8% | 56.1 | 6% | - | 55 / MC / 1 | class (rating), won in last 3, top 5s in last 5 |
-| 15 | Harry Hall | 1.8% | 56.7 | 8% | - | 21 / 12 / 23 | class (rating), good course history |
+| 5 | Ben James | 2.7% | 37.3 | 11% | - | 27 / 2 / 16 | class (rating), top 5s in last 5 |
+| 6 | Doug Ghim | 2.6% | 38.4 | 11% | - | 15 / 35 / 6 | class (rating), top 5s in last 5 |
+| 7 | Keith Mitchell | 2.5% | 40.2 | 10% | - | 35 / 8 / 2 | class (rating), top 5s in last 5 |
+| 8 | Austin Smotherman | 2.3% | 44.3 | 7% | - | MC / 7 / 1 | class (rating), top 5s in last 5, won in last 3 |
+| 9 | Marco Penge | 2.2% | 45.7 | 8% | - | 1 / 63 / MC | class (rating), won in last 3, top 5s in last 5 |
+| 10 | Maverick McNealy | 2.2% | 45.9 | 9% | - | 15 / 59 / MC | class (rating) |
+| 11 | Ben Kohles | 2.2% | 46.1 | 10% | - | 35 / 2 / 25 | class (rating), top 5s in last 5 |
+| 12 | J.T. Poston | 2.2% | 46.5 | 8% | - | 21 / 5 / 22 | class (rating), top 5s in last 5, good course history |
+| 13 | Jordan Smith | 2.1% | 46.5 | 9% | - | 45 / 7 / 8 | class (rating), top 5s in last 5 |
+| 14 | Andrew Novak | 1.8% | 56.3 | 6% | - | 55 / MC / 1 | class (rating), won in last 3, top 5s in last 5 |
+| 15 | Harry Hall | 1.8% | 56.9 | 8% | - | 21 / 12 / 23 | class (rating), good course history |
 
 ## Target prices - 2026-11-16_rsm-classic.csv
 
@@ -57,14 +57,6 @@ Check bookmaker prices against these. Back only at or above the target (ISN fair
 | 23 | Harris English | 72.4 | 86.9 | - | 7 / 42 / MC |  |
 | 24 | Pierceson Coody | 73.8 | 88.5 | - | 27 / 18 / 33 |  |
 | 25 | Kristoffer Ventura | 73.8 | 88.5 | - | 45 / 10 / 50 |  |
-
-## Last week's winners: how they arrived
-
-| Event | Winner | Betfair close | Market rank | Model rank | Last 5 | Build-up |
-|---|---|---|---|---|---|---|
-| The RSM Classic | Marco Penge | - | - | 46 | 63 / MC / 40 / 20 / 68 | played week before, course debut |
-
-Full season: `reports/winner_case_studies.md`
 
 ---
 Log any bet you place in `bets/log.csv` (date, event, player, market, price, stake, book). Closing prices and results fill in automatically.

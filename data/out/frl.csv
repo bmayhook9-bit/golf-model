@@ -1,142 +1,243 @@
 event,tour,course,sigma,player,rating,p_r1_lead,p_r1_t5,p_r1_t10
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Michael Brennan,1.11,0.0115,0.0567,0.1072
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Blades Brown,1.05,0.0127,0.0551,0.1033
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Jackson Koivun,1.17,0.013,0.061,0.1147
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Michael Thorbjornsen,0.95,0.0114,0.0556,0.1034
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Ben James,1.18,0.013,0.0616,0.1124
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Doug Ghim,1.02,0.0116,0.0539,0.104
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Keith Mitchell,0.96,0.0124,0.0557,0.1053
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Austin Smotherman,0.41,0.0083,0.0417,0.0825
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Marco Penge,0.65,0.0093,0.0468,0.0914
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Maverick McNealy,1.11,0.0118,0.0588,0.1117
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Ben Kohles,0.88,0.0109,0.0504,0.0995
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,J.T. Poston,0.86,0.0108,0.0503,0.0983
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Jordan Smith,0.99,0.0125,0.0589,0.1087
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Andrew Novak,0.44,0.0092,0.0432,0.0832
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Harry Hall,0.89,0.0111,0.0519,0.0993
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Brooks Koepka,1.07,0.0126,0.0589,0.1089
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Keegan Bradley,0.86,0.0112,0.0516,0.0983
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Denny McCarthy,0.66,0.0097,0.0471,0.093
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Brian Harman,0.77,0.0114,0.0509,0.0972
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Matt Wallace,1.11,0.0135,0.0579,0.1078
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Harris English,0.96,0.012,0.0548,0.1054
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Chad Ramey,0.25,0.0082,0.0411,0.0812
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Max Greyserman,0.6,0.0104,0.0461,0.0885
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Rasmus Neergaard-Petersen,0.71,0.0102,0.0489,0.0944
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Ricky Castillo,0.56,0.0096,0.044,0.087
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Kristoffer Ventura,0.4,0.0079,0.0413,0.0829
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Christiaan Bezuidenhout,0.77,0.0105,0.049,0.0965
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Sepp Straka,0.49,0.0092,0.0409,0.0824
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Sami Valimaki,0.63,0.0086,0.0452,0.0894
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Rasmus Højgaard,0.57,0.0097,0.047,0.0901
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Chris Kirk,0.48,0.0095,0.0443,0.0859
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Haotong Li,0.43,0.009,0.0415,0.0824
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Emiliano Grillo,0.45,0.0085,0.0413,0.0818
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Pierceson Coody,0.46,0.0087,0.0421,0.0831
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Max McGreevy,0.29,0.0084,0.0394,0.079
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Bud Cauley,0.6,0.0089,0.0452,0.0893
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Zac Blair,0.34,0.0081,0.0394,0.0799
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Steven Fisk,0.29,0.0075,0.0408,0.0803
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Alex Smalley,0.56,0.0087,0.0435,0.0869
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Greyson Sigg,0.26,0.009,0.0408,0.0795
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Sudarshan Yellamaraju,0.5,0.0083,0.0438,0.0879
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Davis Thompson,0.42,0.009,0.0446,0.0869
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Mac Meissner,0.49,0.0096,0.0445,0.0869
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Ryo Hisatsune,0.36,0.0082,0.0414,0.0818
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Eric Cole,0.29,0.0087,0.0411,0.0815
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Erik van Rooyen,0.12,0.0075,0.0386,0.0767
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Neal Shipley,0.23,0.0083,0.039,0.0786
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Mackenzie Hughes,0.26,0.0075,0.0398,0.079
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Joel Dahmen,0.06,0.0074,0.0355,0.0727
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Hayden Springer,0.04,0.0073,0.0346,0.0688
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Lee Hodges,0.2,0.0078,0.0389,0.0757
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Trace Crowe,0.2,0.0075,0.0387,0.0774
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Taylor Moore,0.07,0.007,0.0348,0.0708
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Ben Silverman,0.13,0.0081,0.038,0.0753
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Austin Eckroat,0.12,0.008,0.0374,0.0751
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Adrien Dumont de Chassart,0.06,0.0075,0.0364,0.0742
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Kevin Yu,0.37,0.0079,0.0408,0.0835
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,David Ford,0.16,0.0085,0.0423,0.08
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Johnny Keefer,0.34,0.0085,0.0405,0.0805
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Zach Bauchou,0.43,0.0081,0.0422,0.0826
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Andrew Putnam,0.12,0.0073,0.0372,0.0744
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Rico Hoey,0.29,0.0084,0.0407,0.0802
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Sam Stevens,0.16,0.0076,0.0367,0.0728
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Billy Horschel,0.32,0.0078,0.0428,0.0819
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Luke Clanton,-0.04,0.0073,0.0349,0.0695
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Webb Simpson,0.04,0.0065,0.0356,0.0727
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Jesper Svensson,-0.14,0.0063,0.0323,0.0655
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,John Parry,0.27,0.0074,0.0369,0.0762
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Jackson Suber,0.18,0.0075,0.038,0.0752
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Kevin Roy,0.18,0.0074,0.0383,0.0759
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Vince Whaley,-0.26,0.0065,0.0313,0.0614
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Zecheng Dou,-0.1,0.0071,0.0338,0.0665
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Taylor Pendrith,0.07,0.007,0.036,0.0732
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Chandler Phillips,-0.05,0.0067,0.0349,0.0711
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Matthieu Pavon,-0.02,0.0059,0.0336,0.0703
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Mark Hubbard,-0.26,0.0061,0.0309,0.0641
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Patrick Rodgers,-0.11,0.0068,0.034,0.0684
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Carson Young,-0.2,0.0055,0.0311,0.0624
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,A.J. Ewart,0.08,0.0073,0.0325,0.0689
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Brice Garnett,-0.42,0.005,0.0287,0.0588
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Lucas Glover,-0.17,0.007,0.0338,0.0655
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Matt Kuchar,-0.07,0.0062,0.0326,0.0666
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Karl Vilips,-0.14,0.0066,0.0326,0.0668
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Paul Peterson,-0.17,0.0069,0.0315,0.0634
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Patrick Fishburn,-0.08,0.0072,0.035,0.0681
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,John VanDerLaan,-0.21,0.0063,0.0311,0.0636
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Adam Hadwin,-0.37,0.0053,0.029,0.0611
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Ben Martin,-0.36,0.0056,0.0281,0.0584
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,William Mouw,-0.12,0.0065,0.0348,0.0691
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Kevin Streelman,-0.29,0.0056,0.0292,0.0607
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Dylan Wu,-0.41,0.0058,0.0276,0.0574
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Kensei Hirata,-0.48,0.0048,0.0263,0.0553
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Tony Finau,-0.11,0.0067,0.0344,0.07
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Rikuya Hoshino,-0.17,0.0072,0.0323,0.0644
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,David Lipsky,-0.32,0.005,0.0305,0.0608
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,S.Y. Noh,-0.41,0.0047,0.0281,0.0594
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Adrien Saddier,-0.14,0.0069,0.0327,0.0666
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Garrick Higgo,-0.27,0.0059,0.0304,0.0633
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Will Gordon,-0.48,0.0055,0.0272,0.0574
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Justin Lower,-0.4,0.0054,0.0284,0.058
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,David Skinns,-0.51,0.0047,0.027,0.0552
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Jeremy Paul,-0.63,0.0046,0.0249,0.0516
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Stefano Mazzoli,-0.27,0.0062,0.0305,0.0606
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Patton Kizzire,-0.62,0.0049,0.0265,0.055
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Adam Svensson,-0.56,0.0046,0.0261,0.0543
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Jonathan Byrd,-0.73,0.0041,0.0247,0.0523
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Nick Hardy,-0.66,0.0047,0.0257,0.0521
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Tyler Duncan,-0.57,0.0047,0.0256,0.0537
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,K.H. Lee,-0.59,0.0047,0.0255,0.0543
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Hank Lebioda,-0.65,0.0043,0.0259,0.0542
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Takumi Kanaya,-0.27,0.0062,0.031,0.064
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Aaron Wise,-0.36,0.006,0.0301,0.0626
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Chandler Blanchet,-0.63,0.0052,0.0266,0.0544
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Luke List,-0.57,0.0052,0.0278,0.0566
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Nick Dunlap,-0.7,0.004,0.0236,0.0493
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Troy Merritt,-0.7,0.0043,0.0249,0.0516
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Emilio Gonzalez,-0.56,0.0042,0.0242,0.0534
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Peter Malnati,-0.72,0.0046,0.0241,0.0491
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Davis Riley,-0.71,0.0045,0.0229,0.0488
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Gordon Sargent,-0.63,0.0033,0.0244,0.0524
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Francisco Bidé,-0.85,0.0043,0.0225,0.0472
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Cam Davis,-0.9,0.0047,0.0241,0.0488
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Rafael Campos,-0.86,0.0033,0.0213,0.048
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Calen Sanderson,-0.85,0.004,0.0214,0.0473
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Danny Walker,-0.72,0.0044,0.0238,0.0497
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Davis Chatfield,-0.61,0.0042,0.0263,0.0551
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Harry Higgs,-0.84,0.0045,0.0244,0.0505
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Joe Highsmith,-0.83,0.004,0.0218,0.0477
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Brendon Todd,-1.23,0.003,0.0182,0.0411
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Alejandro Tosti,-0.82,0.0039,0.0228,0.0482
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Jeffrey Kang,-1.08,0.0033,0.0194,0.042
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Adam Schenk,-1.07,0.0034,0.0204,0.0456
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,David Lingmerth,-1.0,0.0031,0.0202,0.0443
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Camilo Villegas,-1.04,0.0031,0.0196,0.0428
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Kevin Kisner,-1.1,0.0041,0.0201,0.0436
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Pontus Nyholm,-1.15,0.0031,0.0188,0.0405
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Nicholas Lindheim,-1.31,0.0032,0.0159,0.0358
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Marcelo Rozo,-1.37,0.0029,0.0175,0.0387
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Jimmy Stanger,-1.28,0.0041,0.0196,0.041
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Christo Lamprecht,-1.79,0.0028,0.0139,0.03
-rsm classic,pga,Sea Island Golf Club (Seaside Course),2.64,Tyler Collet,-1.88,0.0023,0.0128,0.0295
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Rory McIlroy,2.13,0.0225,0.0895,0.158
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Joaquin Niemann,1.65,0.0163,0.0717,0.1295
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Adam Scott,1.36,0.0157,0.066,0.1221
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Daniel Hillier,1.38,0.0142,0.0663,0.1234
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Marc Leishman,1.21,0.0144,0.0625,0.1149
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Nick Voke,1.18,0.0138,0.0602,0.1136
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Alex Noren,1.12,0.0142,0.0622,0.1134
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Tom McKibbin,1.21,0.0149,0.0643,0.1178
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Min Woo Lee,1.06,0.0135,0.0601,0.1103
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Todd Sinnott,1.08,0.0135,0.058,0.1087
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Corey Conners,0.77,0.0106,0.0524,0.0998
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Ryan Fox,0.81,0.0113,0.0524,0.1018
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Sam Bairstow,0.81,0.0117,0.0545,0.1019
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Rasmus Neergaard-Petersen,0.71,0.0116,0.0538,0.1011
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Lucas Herbert,0.8,0.0123,0.0568,0.1066
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Thomas Pieters,0.93,0.0127,0.0573,0.1087
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Harold Varner III,0.84,0.0124,0.0544,0.103
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Sebastian Munoz,0.54,0.0112,0.0481,0.0917
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Sudarshan Yellamaraju,0.5,0.0109,0.0485,0.092
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Joel Girrbach,0.45,0.0088,0.0481,0.0902
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Byeong Hun An,0.41,0.0083,0.0435,0.0867
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Brandon Stone,0.48,0.0094,0.0459,0.0886
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Kazuma Kobori,0.48,0.0102,0.0475,0.0904
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Ryo Hisatsune,0.36,0.0096,0.0444,0.0855
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Romain Langasque,0.4,0.0106,0.0462,0.0882
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Johannes Veerman,0.29,0.0088,0.0424,0.0831
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Nicolai Højgaard,0.48,0.0094,0.045,0.09
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Ashun Wu,0.29,0.0091,0.0422,0.0802
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Pablo Ereño,0.26,0.0092,0.0418,0.082
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,David Law,0.18,0.0091,0.0425,0.0801
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Eddie Pepperell,0.3,0.0091,0.0439,0.085
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Ugo Coussaud,0.4,0.0079,0.0425,0.0836
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Darius Van Driel,0.2,0.0088,0.0425,0.083
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Tapio Pulkkanen,0.11,0.0074,0.0394,0.0779
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Sandy Scott,0.25,0.0091,0.042,0.0831
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Caleb Surratt,0.15,0.0087,0.0406,0.079
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Cameron John,0.14,0.0077,0.0412,0.0789
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Sahith Theegala,0.16,0.0085,0.041,0.0806
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Richard Mansell,0.28,0.0081,0.0411,0.0815
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Kevin Yu,0.37,0.0099,0.0454,0.0889
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Curtis Luck,-0.18,0.0062,0.0343,0.0678
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Marcus Helligkilde,0.27,0.0091,0.0417,0.0826
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Filippo Celli,0.13,0.0081,0.0399,0.0812
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Nicolai Von Dellingshausen,-0.07,0.0084,0.0381,0.0735
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Andrew Wilson,0.08,0.0087,0.0401,0.0797
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Oihan Guillamoundeguy,0.15,0.009,0.0399,0.0799
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Carlos Ortiz,0.22,0.0077,0.0398,0.0796
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Jason Scrivener,-0.01,0.0069,0.0386,0.0764
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Brandon Robinson Thompson,0.02,0.0084,0.0382,0.0752
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Elvis Smylie,0.17,0.0085,0.0411,0.0807
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Edoardo Molinari,0.05,0.008,0.0405,0.0801
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Matt Jones,0.04,0.0077,0.0372,0.0757
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Wade Ormsby,0.09,0.0076,0.0389,0.0765
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Jake McLeod,-0.37,0.0068,0.0339,0.0664
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,John Catlin,0.17,0.0086,0.0395,0.0781
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Kiradech Aphibarnrat,-0.08,0.0065,0.0375,0.0757
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Karl Vilips,-0.14,0.0072,0.0352,0.0724
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Sebastian Söderberg,0.02,0.0075,0.0379,0.0762
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Harrison Crowe,-0.41,0.0061,0.034,0.0654
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Yanhan Zhou,0.0,0.0072,0.0367,0.0758
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Christofer Blomstrand,-0.12,0.0067,0.036,0.0698
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Lars Van Der Vight,-0.35,0.0064,0.0317,0.0648
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Julien Sale,-0.35,0.006,0.0292,0.0607
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Tom Lewis,-0.16,0.0073,0.0343,0.07
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Jannik De Bruyn,-0.31,0.006,0.0321,0.0654
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Jack Thompson,-0.29,0.0066,0.0338,0.0671
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,David Ravetto,-0.09,0.0069,0.0368,0.0739
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Connor Syme,-0.3,0.0065,0.033,0.0665
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Rafa Cabrera Bello,-0.1,0.0066,0.0358,0.0714
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Ben Schmidt,-0.15,0.0073,0.035,0.072
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Josh Geary,-0.41,0.0062,0.0328,0.0652
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Ivan Cantero,-0.43,0.0062,0.0322,0.0639
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Haydn Barron,-0.47,0.0054,0.0287,0.0609
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Ricardo Gouveia,-0.2,0.0058,0.033,0.0686
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Daniel Gale,-0.53,0.0058,0.0309,0.0621
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Darcy Brereton,-0.47,0.0056,0.0307,0.0616
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Marc Warren,-0.55,0.0059,0.0304,0.0614
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Adam Bland,-0.47,0.0067,0.031,0.0632
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Ryan Lumsden,-0.52,0.0053,0.0289,0.0594
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Nathan Barbieri,-0.71,0.0054,0.0291,0.0582
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,James Marchesani,-0.72,0.0046,0.027,0.0566
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Jack Buchanan,-0.62,0.005,0.0286,0.059
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Rocco Repetto Taylor,-0.68,0.0052,0.0283,0.0584
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Geoff Ogilvy,-0.81,0.0054,0.0273,0.0551
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Oliver Bekker,-0.62,0.0055,0.0275,0.0574
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Cam Davis,-0.9,0.0053,0.0262,0.0545
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Sebastian Friedrichsen,-0.56,0.0054,0.0295,0.0609
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,David Micheluzzi,-0.61,0.005,0.0279,0.0561
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Junghwan Lee,-0.69,0.0055,0.0282,0.0579
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Ross Steelman,-1.05,0.0036,0.0226,0.0509
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Herman Loubser,-0.95,0.0049,0.0256,0.0525
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Anthony Quayle,-0.67,0.005,0.0277,0.0576
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Matias Sanchez,-0.78,0.0042,0.0264,0.0549
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,John Gough,-0.99,0.0049,0.0251,0.0523
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Will Enefer,-0.89,0.0048,0.025,0.0532
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Travis Smyth,-0.91,0.0047,0.0258,0.0517
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Ryan Peake,-0.92,0.0042,0.025,0.0521
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Austin Bautista,-0.91,0.004,0.0243,0.0516
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Justin Warren,-1.3,0.0036,0.0194,0.0422
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,James Gibellini,-1.54,0.0028,0.0178,0.0397
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Christopher Wood,-1.15,0.0039,0.0219,0.0456
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,William Bruyeres,-1.54,0.0037,0.0188,0.0415
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Josh Younger,-1.54,0.0031,0.0197,0.0417
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Stephen Allan,-1.54,0.0033,0.0184,0.0383
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Douglas Klein,-1.54,0.0032,0.0177,0.0404
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Michael La Sasso,-1.26,0.0041,0.0216,0.0446
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Adam Wallin,-1.54,0.0032,0.0186,0.0409
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Ben Henkel,-1.54,0.003,0.018,0.0409
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Liam Nolan,-1.54,0.0038,0.0195,0.0406
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Maxence Giboudot,-1.54,0.003,0.0176,0.0382
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Will Florimo,-1.54,0.0033,0.0186,0.0393
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Taisei Nagasaki,-1.54,0.0031,0.0181,0.0396
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Thomas Giroux,-1.54,0.0032,0.0178,0.0384
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Paul Beauvy,-1.54,0.0034,0.0189,0.0411
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Brady Watt,-1.54,0.0031,0.0203,0.0415
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Cam Smith,-1.54,0.0038,0.0196,0.0409
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Andre Lautee,-1.54,0.0028,0.0178,0.0377
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Eliot Baker,-1.54,0.004,0.021,0.0425
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Connor McDade,-1.54,0.0034,0.0192,0.0413
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,David Nyfjall,-1.54,0.0031,0.0179,0.0395
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Fifa Laopakdee,-1.54,0.0036,0.0205,0.043
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Harry Takis,-1.54,0.003,0.019,0.0398
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Declan O Donovan,-1.54,0.0032,0.0187,0.0398
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Kayun Mudadana,-1.54,0.0029,0.018,0.0397
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Jeff Guan,-1.54,0.003,0.0182,0.0393
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Jimmy Zheng,-1.54,0.0035,0.0186,0.0412
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Jansen Preston,-1.54,0.0034,0.0188,0.0408
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Jared Edwards,-1.54,0.0036,0.018,0.0402
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Jose Luis Ballester,-1.54,0.0038,0.0188,0.0409
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Josh Edgar,-1.54,0.0039,0.0194,0.0408
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Mj Maguire,-1.54,0.0027,0.0172,0.0385
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Joseph Serhan,-1.54,0.0036,0.0191,0.0411
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Lachie Aylen,-1.54,0.0038,0.0203,0.0429
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Matteo Cristoni,-1.54,0.0034,0.0194,0.0409
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Tommy Morrison,-1.54,0.0037,0.0188,0.0403
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Lachlan Barker,-1.5,0.0026,0.0196,0.0425
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Jasper Stubbs,-1.58,0.0026,0.0182,0.0387
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Andrew Martin,-1.53,0.0028,0.0184,0.0403
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Connor Mckinney,-1.42,0.0043,0.0215,0.0456
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Zach Murray,-1.25,0.0038,0.0206,0.0452
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Josh Armstrong,-1.56,0.0033,0.0189,0.0409
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Saptak Talwar,-1.69,0.0037,0.0186,0.0384
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Cory Crawford,-1.54,0.0038,0.0171,0.0382
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Michael Wright,-1.5,0.0031,0.0184,0.0401
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,James Conran,-1.54,0.0034,0.0179,0.0396
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Philipp Katich,-1.58,0.0038,0.0203,0.0412
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Blake Proverbs,-1.54,0.0034,0.0182,0.0404
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Jordan Doull,-1.57,0.003,0.0189,0.0409
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Andrew Campbell,-1.53,0.0036,0.0198,0.0422
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Louis Dobbelaar,-1.96,0.0024,0.0149,0.0338
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Ben Eccles,-2.01,0.0024,0.0139,0.0315
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Austen Truslow,-1.92,0.0025,0.0144,0.0327
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Peter Lonard,-1.99,0.0027,0.0152,0.0329
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Phoenix Campbell,-2.07,0.0026,0.0153,0.033
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,John Senden,-2.45,0.0019,0.0125,0.0276
+DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Brett Coletta,-2.47,0.0022,0.012,0.0267
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Kristoffer Reitan,1.15,0.0205,0.0934,0.1788
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Bryson DeChambeau,1.78,0.027,0.1138,0.2113
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Oliver Lindell,1.37,0.0202,0.1006,0.1943
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Francesco Laporta,1.03,0.0179,0.0904,0.1785
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Louis Oosthuizen,1.55,0.0248,0.1047,0.2014
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Jacob Skov Olesen,1.21,0.0198,0.0922,0.1787
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Jordan Smith,0.99,0.0179,0.0883,0.1699
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Victor Perez,1.05,0.0185,0.0882,0.1719
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,David Puig,1.18,0.0196,0.0921,0.1778
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Wyndham Clark,1.16,0.0203,0.0939,0.1802
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Ben Griffin,1.2,0.0206,0.0948,0.1819
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Angel Ayora,1.15,0.021,0.095,0.1824
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Marco Penge,0.65,0.0147,0.0766,0.154
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Jayden Schaper,1.11,0.0185,0.0895,0.1749
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Ewen Ferguson,0.99,0.0177,0.0865,0.1719
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Joost Luiten,0.81,0.0143,0.0772,0.1597
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Dean Burmester,0.99,0.0185,0.0882,0.1721
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Matthew Jordan,0.84,0.017,0.0826,0.1635
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Bernd Wiesberger,1.06,0.0169,0.0883,0.1728
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Casey Jarvis,0.76,0.0166,0.0778,0.1568
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Antoine Rozner,0.79,0.0174,0.0814,0.1597
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Mikael Lindberg,0.72,0.0166,0.0798,0.1603
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Christiaan Bezuidenhout,0.77,0.0172,0.0823,0.159
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Matt Wallace,1.11,0.0186,0.0921,0.1771
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Hennie Du Plessis,0.69,0.015,0.076,0.1545
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Branden Grace,0.58,0.0145,0.0733,0.1502
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Frederic Lacroix,0.58,0.0146,0.075,0.1508
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Joe Dean,0.8,0.0161,0.081,0.1587
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Brian Harman,0.77,0.0161,0.0819,0.1611
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Martin Couvra,0.63,0.0144,0.0761,0.154
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Nacho Elvira,0.64,0.0145,0.0776,0.1553
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Nathan Kimsey,0.74,0.0157,0.0771,0.1553
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Calum Hill,0.83,0.0158,0.0785,0.1594
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Justin Rose,0.91,0.0178,0.0879,0.1716
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Dan Bradbury,0.55,0.0147,0.074,0.149
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Niklas Norgaard,-0.09,0.0092,0.0533,0.1177
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Marcus Armitage,0.64,0.0162,0.0784,0.1532
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Jorge Campillo,0.46,0.0137,0.0708,0.1434
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Angel Hidalgo,0.44,0.0139,0.0738,0.1462
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Alejandro Del Rey,0.52,0.015,0.0746,0.1516
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Gregorio De Leo,0.52,0.0142,0.0745,0.1483
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Andy Sullivan,0.58,0.013,0.0713,0.1457
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Joakim Lagergren,0.58,0.0142,0.0746,0.149
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Julien Guerrier,0.49,0.0148,0.0742,0.1483
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Adrian Otaegui,0.3,0.0138,0.0675,0.1378
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Jeff Winther,0.51,0.0143,0.0731,0.1434
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Bubba Watson,0.57,0.0152,0.0744,0.151
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Yuto Katsuragawa,0.03,0.0113,0.0592,0.1237
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Freddy Schott,0.39,0.0129,0.072,0.1448
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Shaun Norris,0.51,0.0141,0.0708,0.1461
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Davis Bryant,0.41,0.0129,0.0697,0.1398
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Scott Jamieson,0.03,0.0106,0.0606,0.1259
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Paul Waring,0.27,0.0126,0.0665,0.1374
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,John Parry,0.27,0.0123,0.0625,0.1319
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Wenyi Ding,0.24,0.0126,0.0667,0.1362
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Grant Forrest,0.1,0.0131,0.0627,0.1322
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Thriston Lawrence,0.03,0.0113,0.0605,0.1252
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Manuel Elvira,0.18,0.013,0.0638,0.132
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Richard Sterne,-0.08,0.0109,0.0589,0.1219
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Adrien Saddier,-0.14,0.0105,0.0554,0.1183
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Patrick Rodgers,-0.11,0.0098,0.0577,0.1224
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Stefano Mazzoli,-0.27,0.009,0.0524,0.112
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Michael Hollick,-0.28,0.0105,0.0537,0.1133
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Jordan Gumberg,-0.61,0.0086,0.0482,0.1025
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Yurav Premlall,-0.66,0.0079,0.0477,0.1007
+DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Aldrich Potgieter,-0.87,0.0074,0.0422,0.0893
+PGA Hero World Challenge 2026,pga,Albany GC,2.94,Scottie Scheffler,3.01,0.0996,0.3942,0.6576
+PGA Hero World Challenge 2026,pga,Albany GC,2.94,Matt Fitzpatrick,1.91,0.0659,0.3047,0.5685
+PGA Hero World Challenge 2026,pga,Albany GC,2.94,Jacob Bridgeman ,0.65,0.0418,0.2239,0.472
+PGA Hero World Challenge 2026,pga,Albany GC,2.94,Xander Schauffele,1.71,0.0615,0.2916,0.555
+PGA Hero World Challenge 2026,pga,Albany GC,2.94,Sam Burns ,0.65,0.0415,0.2236,0.4687
+PGA Hero World Challenge 2026,pga,Albany GC,2.94,Si Woo Kim ,0.65,0.0417,0.2226,0.4683
+PGA Hero World Challenge 2026,pga,Albany GC,2.94,J.J. Spaun,1.36,0.0571,0.2705,0.5281
+PGA Hero World Challenge 2026,pga,Albany GC,2.94,Chris Gotterup ,0.65,0.0414,0.2221,0.4702
+PGA Hero World Challenge 2026,pga,Albany GC,2.94,Michael Brennan,1.11,0.0495,0.2508,0.5024
+PGA Hero World Challenge 2026,pga,Albany GC,2.94,Robert MacIntyre,1.47,0.0589,0.2763,0.534
+PGA Hero World Challenge 2026,pga,Albany GC,2.94,Ryan Gerard,1.35,0.0579,0.2748,0.5279
+PGA Hero World Challenge 2026,pga,Albany GC,2.94,Cameron Young ,0.65,0.0424,0.2225,0.4639
+PGA Hero World Challenge 2026,pga,Albany GC,2.94,Hideki Matsuyama ,0.65,0.0431,0.222,0.4645
+PGA Hero World Challenge 2026,pga,Albany GC,2.94,Justin Thomas ,0.65,0.0436,0.2286,0.4729
+PGA Hero World Challenge 2026,pga,Albany GC,2.94,Tom Kim ,0.65,0.0419,0.2217,0.4642
+PGA Hero World Challenge 2026,pga,Albany GC,2.94,Keegan Bradley,0.86,0.0448,0.2376,0.4893
+PGA Hero World Challenge 2026,pga,Albany GC,2.94,Sepp Straka,0.49,0.0376,0.2166,0.4563
+PGA Hero World Challenge 2026,pga,Albany GC,2.94,Rickie Fowler,0.65,0.0406,0.2279,0.4716
+PGA Hero World Challenge 2026,pga,Albany GC,2.94,Akshay Bhatia,0.89,0.0467,0.241,0.4916
+PGA Hero World Challenge 2026,pga,Albany GC,2.94,Tiger Woods ,0.65,0.0423,0.2269,0.4727

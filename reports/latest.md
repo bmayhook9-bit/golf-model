@@ -1,6 +1,8 @@
 # Golf shortlist - 2026-12-08
 
-Prices: `prices_20261208T0043.csv` (1h old) · ISN model: `2026-11-16_rsm-classic.csv`
+Prices: `prices_20261208T0043.csv` (22h old) · ISN model: `2026-11-16_rsm-classic.csv`
+
+**Warning: prices are 22 hours old** - the Mac snapshot probably didn't run. Check prices before betting.
 
 ## DPW Tour Mauritius Open 2026
 

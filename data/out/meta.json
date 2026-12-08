@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-08T01:42:51.694061+00:00",
+ "generated": "2026-12-08T23:09:39.031081+00:00",
  "prices_file": "prices_20261208T0043.csv",
- "prices_age_h": 1.0,
+ "prices_age_h": 22.4,
  "isn_file": "2026-11-16_rsm-classic.csv",
  "edge_min": 0.2,
  "lead_max_price": 20.0

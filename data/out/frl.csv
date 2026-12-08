@@ -1,243 +1,157 @@
 event,tour,course,sigma,player,rating,p_r1_lead,p_r1_t5,p_r1_t10
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Rory McIlroy,2.13,0.0225,0.0895,0.1581
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Joaquin Niemann,1.65,0.0164,0.0717,0.1295
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Adam Scott,1.36,0.0157,0.066,0.1221
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Daniel Hillier,1.38,0.0142,0.0663,0.1234
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Marc Leishman,1.21,0.0144,0.0625,0.1149
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Nick Voke,1.18,0.0138,0.0602,0.1136
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Alex Noren,1.12,0.0142,0.0622,0.1134
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Tom McKibbin,1.21,0.0149,0.0643,0.1179
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Min Woo Lee,1.06,0.0135,0.0601,0.1103
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Todd Sinnott,1.08,0.0135,0.058,0.1087
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Corey Conners,0.77,0.0106,0.0524,0.0998
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Ryan Fox,0.81,0.0113,0.0524,0.1018
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Sam Bairstow,0.81,0.0116,0.0545,0.1019
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Rasmus Neergaard-Petersen,0.71,0.0116,0.0538,0.101
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Lucas Herbert,0.8,0.0123,0.0567,0.1066
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Thomas Pieters,0.93,0.0127,0.0573,0.1087
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Harold Varner III,0.84,0.0124,0.0544,0.103
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Sebastian Munoz,0.54,0.0112,0.0481,0.0917
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Sudarshan Yellamaraju,0.5,0.0109,0.0485,0.092
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Joel Girrbach,0.44,0.0088,0.0481,0.0902
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Byeong Hun An,0.41,0.0083,0.0436,0.0867
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Brandon Stone,0.48,0.0094,0.046,0.0886
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Kazuma Kobori,0.48,0.0102,0.0475,0.0904
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Ryo Hisatsune,0.36,0.0096,0.0444,0.0854
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Romain Langasque,0.4,0.0106,0.0462,0.0883
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Johannes Veerman,0.29,0.0088,0.0424,0.0831
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Nicolai Højgaard,0.48,0.0094,0.045,0.0901
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Ashun Wu,0.29,0.0091,0.0422,0.0801
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Pablo Ereño,0.26,0.0092,0.0417,0.082
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,David Law,0.18,0.0091,0.0425,0.0801
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Eddie Pepperell,0.3,0.0091,0.0439,0.085
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Ugo Coussaud,0.4,0.0079,0.0424,0.0835
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Darius Van Driel,0.2,0.0088,0.0425,0.083
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Tapio Pulkkanen,0.11,0.0074,0.0394,0.0779
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Sandy Scott,0.25,0.0091,0.042,0.083
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Caleb Surratt,0.15,0.0087,0.0406,0.079
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Cameron John,0.14,0.0077,0.0412,0.0789
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Sahith Theegala,0.16,0.0085,0.041,0.0806
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Richard Mansell,0.28,0.0081,0.0411,0.0815
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Kevin Yu,0.37,0.0099,0.0454,0.089
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Curtis Luck,-0.18,0.0062,0.0343,0.0678
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Marcus Helligkilde,0.27,0.009,0.0417,0.0826
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Filippo Celli,0.13,0.0081,0.0399,0.0812
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Nicolai Von Dellingshausen,-0.07,0.0084,0.0382,0.0735
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Andrew Wilson,0.08,0.0087,0.0401,0.0797
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Oihan Guillamoundeguy,0.15,0.009,0.0399,0.0799
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Carlos Ortiz,0.22,0.0077,0.0399,0.0796
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Jason Scrivener,-0.01,0.0069,0.0386,0.0764
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Brandon Robinson Thompson,0.02,0.0084,0.0382,0.0751
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Elvis Smylie,0.16,0.0086,0.0411,0.0807
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Edoardo Molinari,0.05,0.008,0.0406,0.0802
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Matt Jones,0.04,0.0077,0.0372,0.0757
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Wade Ormsby,0.09,0.0076,0.0389,0.0765
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Jake McLeod,-0.37,0.0068,0.0339,0.0664
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,John Catlin,0.17,0.0087,0.0394,0.0781
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Kiradech Aphibarnrat,-0.08,0.0065,0.0375,0.0758
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Karl Vilips,-0.14,0.0072,0.0352,0.0724
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Sebastian Söderberg,0.02,0.0075,0.0379,0.0762
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Harrison Crowe,-0.41,0.0061,0.034,0.0654
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Yanhan Zhou,0.0,0.0072,0.0367,0.0758
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Christofer Blomstrand,-0.12,0.0067,0.036,0.0698
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Lars Van Der Vight,-0.35,0.0064,0.0317,0.0648
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Julien Sale,-0.35,0.006,0.0292,0.0607
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Tom Lewis,-0.16,0.0073,0.0343,0.07
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Jannik De Bruyn,-0.31,0.006,0.0321,0.0654
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Jack Thompson,-0.29,0.0066,0.0338,0.0671
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,David Ravetto,-0.09,0.0069,0.0368,0.0739
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Connor Syme,-0.3,0.0065,0.033,0.0665
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Rafa Cabrera Bello,-0.1,0.0066,0.0358,0.0714
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Ben Schmidt,-0.15,0.0073,0.035,0.072
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Josh Geary,-0.41,0.0062,0.0328,0.0652
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Ivan Cantero,-0.43,0.0062,0.0322,0.0639
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Haydn Barron,-0.47,0.0054,0.0287,0.0609
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Ricardo Gouveia,-0.2,0.0058,0.033,0.0686
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Daniel Gale,-0.53,0.0058,0.0309,0.0621
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Darcy Brereton,-0.47,0.0056,0.0307,0.0616
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Marc Warren,-0.55,0.0059,0.0304,0.0614
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Adam Bland,-0.47,0.0067,0.031,0.0632
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Ryan Lumsden,-0.52,0.0053,0.0289,0.0594
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Nathan Barbieri,-0.71,0.0054,0.0291,0.0582
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,James Marchesani,-0.73,0.0047,0.027,0.0566
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Jack Buchanan,-0.62,0.005,0.0286,0.059
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Rocco Repetto Taylor,-0.68,0.0052,0.0283,0.0584
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Geoff Ogilvy,-0.81,0.0054,0.0273,0.055
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Oliver Bekker,-0.62,0.0055,0.0275,0.0574
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Cam Davis,-0.9,0.0053,0.0262,0.0544
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Sebastian Friedrichsen,-0.56,0.0054,0.0295,0.0609
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,David Micheluzzi,-0.61,0.005,0.0279,0.0561
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Junghwan Lee,-0.69,0.0055,0.0282,0.0578
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Ross Steelman,-1.05,0.0036,0.0227,0.0509
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Herman Loubser,-0.95,0.0049,0.0256,0.0524
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Anthony Quayle,-0.67,0.0051,0.0277,0.0576
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Matias Sanchez,-0.78,0.0042,0.0264,0.0549
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,John Gough,-0.99,0.0049,0.0251,0.0523
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Will Enefer,-0.89,0.0048,0.025,0.0532
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Travis Smyth,-0.91,0.0047,0.0258,0.0517
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Ryan Peake,-0.92,0.0042,0.025,0.0521
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Austin Bautista,-0.91,0.004,0.0243,0.0516
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Justin Warren,-1.3,0.0036,0.0194,0.0422
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,James Gibellini,-1.54,0.0028,0.0178,0.0397
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Christopher Wood,-1.15,0.0038,0.0219,0.0457
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,William Bruyeres,-1.54,0.0037,0.0188,0.0415
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Josh Younger,-1.54,0.0031,0.0196,0.0417
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Stephen Allan,-1.54,0.0033,0.0184,0.0383
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Douglas Klein,-1.54,0.0032,0.0177,0.0404
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Michael La Sasso,-1.26,0.0041,0.0215,0.0445
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Adam Wallin,-1.54,0.0032,0.0186,0.0408
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Ben Henkel,-1.54,0.003,0.018,0.0409
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Liam Nolan,-1.54,0.0039,0.0195,0.0407
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Maxence Giboudot,-1.54,0.003,0.0176,0.0382
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Will Florimo,-1.54,0.0033,0.0186,0.0393
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Taisei Nagasaki,-1.54,0.0031,0.0181,0.0396
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Thomas Giroux,-1.54,0.0032,0.0178,0.0384
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Paul Beauvy,-1.54,0.0034,0.0189,0.0411
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Brady Watt,-1.54,0.0031,0.0202,0.0415
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Cam Smith,-1.54,0.0038,0.0196,0.0409
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Andre Lautee,-1.54,0.0028,0.0178,0.0377
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Eliot Baker,-1.54,0.004,0.021,0.0425
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Connor McDade,-1.54,0.0033,0.0192,0.0413
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,David Nyfjall,-1.54,0.0031,0.018,0.0395
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Fifa Laopakdee,-1.54,0.0036,0.0205,0.043
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Harry Takis,-1.54,0.003,0.019,0.0398
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Declan O Donovan,-1.54,0.0032,0.0186,0.0398
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Kayun Mudadana,-1.54,0.0029,0.018,0.0397
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Jeff Guan,-1.54,0.003,0.0182,0.0393
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Jimmy Zheng,-1.54,0.0035,0.0186,0.0412
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Jansen Preston,-1.54,0.0034,0.0188,0.0408
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Jared Edwards,-1.54,0.0036,0.018,0.0402
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Jose Luis Ballester,-1.54,0.0038,0.0188,0.0409
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Josh Edgar,-1.54,0.0038,0.0194,0.0408
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Mj Maguire,-1.54,0.0027,0.0172,0.0385
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Joseph Serhan,-1.54,0.0036,0.0191,0.0412
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Lachie Aylen,-1.54,0.0038,0.0203,0.0429
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Matteo Cristoni,-1.54,0.0034,0.0194,0.0409
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Tommy Morrison,-1.54,0.0036,0.0188,0.0403
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Lachlan Barker,-1.5,0.0026,0.0196,0.0424
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Jasper Stubbs,-1.58,0.0026,0.0182,0.0387
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Andrew Martin,-1.53,0.0028,0.0184,0.0403
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Connor Mckinney,-1.42,0.0043,0.0215,0.0457
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Zach Murray,-1.25,0.0038,0.0205,0.0452
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Josh Armstrong,-1.56,0.0033,0.0189,0.0409
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Saptak Talwar,-1.69,0.0037,0.0186,0.0384
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Cory Crawford,-1.54,0.0038,0.0171,0.0381
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Michael Wright,-1.51,0.0031,0.0184,0.0401
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,James Conran,-1.54,0.0034,0.0179,0.0396
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Philipp Katich,-1.58,0.0038,0.0202,0.0412
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Blake Proverbs,-1.54,0.0034,0.0182,0.0404
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Jordan Doull,-1.57,0.003,0.0189,0.0409
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Andrew Campbell,-1.53,0.0036,0.0198,0.0422
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Louis Dobbelaar,-1.96,0.0024,0.0149,0.0338
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Ben Eccles,-2.01,0.0024,0.0139,0.0315
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Austen Truslow,-1.92,0.0025,0.0144,0.0327
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Peter Lonard,-1.99,0.0027,0.0152,0.0329
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Phoenix Campbell,-2.07,0.0026,0.0153,0.033
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,John Senden,-2.45,0.0019,0.0124,0.0276
-DPW Tour Australian Open 2026,eur,Victoria GC,2.94,Brett Coletta,-2.48,0.0022,0.012,0.0267
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Kristoffer Reitan,1.15,0.0205,0.0935,0.1788
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Bryson DeChambeau,1.78,0.027,0.1137,0.2113
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Oliver Lindell,1.37,0.0202,0.1007,0.1943
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Francesco Laporta,1.03,0.0179,0.0904,0.1784
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Louis Oosthuizen,1.55,0.0248,0.1047,0.2014
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Jacob Skov Olesen,1.21,0.0198,0.0922,0.1787
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Jordan Smith,0.99,0.0179,0.0883,0.1699
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Victor Perez,1.05,0.0185,0.0882,0.1718
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,David Puig,1.18,0.0196,0.0921,0.1778
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Wyndham Clark,1.16,0.0203,0.0939,0.1802
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Ben Griffin,1.2,0.0206,0.0948,0.1819
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Angel Ayora,1.15,0.021,0.095,0.1823
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Marco Penge,0.65,0.0147,0.0766,0.154
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Jayden Schaper,1.11,0.0185,0.0895,0.1749
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Ewen Ferguson,0.99,0.0177,0.0865,0.1719
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Joost Luiten,0.8,0.0143,0.0772,0.1597
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Dean Burmester,0.99,0.0184,0.0882,0.1721
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Matthew Jordan,0.84,0.017,0.0826,0.1635
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Bernd Wiesberger,1.06,0.0169,0.0883,0.1728
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Casey Jarvis,0.76,0.0166,0.0778,0.1568
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Antoine Rozner,0.79,0.0174,0.0814,0.1597
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Mikael Lindberg,0.72,0.0166,0.0798,0.1603
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Christiaan Bezuidenhout,0.77,0.0172,0.0823,0.1591
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Matt Wallace,1.11,0.0186,0.0921,0.1772
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Hennie Du Plessis,0.69,0.015,0.076,0.1546
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Branden Grace,0.58,0.0145,0.0732,0.1502
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Frederic Lacroix,0.58,0.0146,0.075,0.1507
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Joe Dean,0.8,0.0161,0.081,0.1588
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Brian Harman,0.77,0.0161,0.0819,0.1611
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Martin Couvra,0.63,0.0144,0.0761,0.1541
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Nacho Elvira,0.64,0.0145,0.0776,0.1553
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Nathan Kimsey,0.74,0.0157,0.0771,0.1553
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Calum Hill,0.83,0.0158,0.0785,0.1593
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Justin Rose,0.91,0.0178,0.0879,0.1716
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Dan Bradbury,0.55,0.0147,0.0741,0.149
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Niklas Norgaard,-0.1,0.0092,0.0533,0.1177
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Marcus Armitage,0.64,0.0162,0.0784,0.1531
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Jorge Campillo,0.46,0.0137,0.0708,0.1434
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Angel Hidalgo,0.44,0.0139,0.0738,0.1463
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Alejandro Del Rey,0.52,0.015,0.0747,0.1515
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Gregorio De Leo,0.52,0.0142,0.0745,0.1483
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Andy Sullivan,0.58,0.013,0.0713,0.1457
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Joakim Lagergren,0.58,0.0142,0.0745,0.149
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Julien Guerrier,0.48,0.0148,0.0743,0.1483
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Adrian Otaegui,0.3,0.0138,0.0675,0.1379
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Jeff Winther,0.51,0.0143,0.0731,0.1434
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Bubba Watson,0.57,0.0152,0.0744,0.1509
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Yuto Katsuragawa,0.03,0.0113,0.0592,0.1238
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Freddy Schott,0.39,0.0129,0.0721,0.1448
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Shaun Norris,0.51,0.0141,0.0707,0.1462
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Davis Bryant,0.41,0.0129,0.0697,0.1398
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Scott Jamieson,0.03,0.0106,0.0606,0.1259
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Paul Waring,0.27,0.0126,0.0666,0.1374
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,John Parry,0.27,0.0123,0.0624,0.1318
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Wenyi Ding,0.24,0.0126,0.0668,0.1362
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Grant Forrest,0.1,0.0131,0.0627,0.1322
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Thriston Lawrence,0.03,0.0113,0.0606,0.1253
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Manuel Elvira,0.18,0.013,0.0638,0.132
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Richard Sterne,-0.08,0.0109,0.0589,0.1219
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Adrien Saddier,-0.14,0.0105,0.0554,0.1184
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Patrick Rodgers,-0.11,0.0098,0.0577,0.1224
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Stefano Mazzoli,-0.27,0.009,0.0525,0.112
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Michael Hollick,-0.28,0.0105,0.0537,0.1134
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Jordan Gumberg,-0.61,0.0086,0.0482,0.1025
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Yurav Premlall,-0.66,0.0078,0.0477,0.1007
-DPW Tour Nedbank Golf Challenge 2026,eur,Gary Player CC,2.94,Aldrich Potgieter,-0.87,0.0074,0.0422,0.0892
-PGA Hero World Challenge 2026,pga,Albany GC,2.94,Scottie Scheffler,3.12,0.1037,0.4048,0.6674
-PGA Hero World Challenge 2026,pga,Albany GC,2.94,Matt Fitzpatrick,1.94,0.067,0.3087,0.5731
-PGA Hero World Challenge 2026,pga,Albany GC,2.94,Jacob Bridgeman ,0.59,0.0412,0.2226,0.471
-PGA Hero World Challenge 2026,pga,Albany GC,2.94,Xander Schauffele,1.76,0.0632,0.2979,0.5624
-PGA Hero World Challenge 2026,pga,Albany GC,2.94,Sam Burns ,0.59,0.0406,0.2223,0.4669
-PGA Hero World Challenge 2026,pga,Albany GC,2.94,Si Woo Kim ,0.59,0.0412,0.2205,0.467
-PGA Hero World Challenge 2026,pga,Albany GC,2.94,J.J. Spaun,1.43,0.0597,0.2769,0.5358
-PGA Hero World Challenge 2026,pga,Albany GC,2.94,Chris Gotterup ,0.59,0.041,0.2202,0.4681
-PGA Hero World Challenge 2026,pga,Albany GC,2.94,Michael Brennan,1.15,0.0507,0.2545,0.5079
-PGA Hero World Challenge 2026,pga,Albany GC,2.94,Robert MacIntyre,1.22,0.0543,0.2624,0.5166
-PGA Hero World Challenge 2026,pga,Albany GC,2.94,Ryan Gerard,1.36,0.0587,0.2779,0.5319
-PGA Hero World Challenge 2026,pga,Albany GC,2.94,Cameron Young ,0.59,0.0418,0.2214,0.4622
-PGA Hero World Challenge 2026,pga,Albany GC,2.94,Hideki Matsuyama ,0.59,0.0427,0.2205,0.4631
-PGA Hero World Challenge 2026,pga,Albany GC,2.94,Justin Thomas ,0.59,0.0433,0.2272,0.4701
-PGA Hero World Challenge 2026,pga,Albany GC,2.94,Tom Kim ,0.59,0.0413,0.2195,0.4625
-PGA Hero World Challenge 2026,pga,Albany GC,2.94,Keegan Bradley,0.84,0.0447,0.2385,0.4906
-PGA Hero World Challenge 2026,pga,Albany GC,2.94,Sepp Straka,0.51,0.0386,0.2193,0.461
-PGA Hero World Challenge 2026,pga,Albany GC,2.94,Rickie Fowler,0.59,0.0402,0.2263,0.4699
-PGA Hero World Challenge 2026,pga,Albany GC,2.94,Akshay Bhatia,0.73,0.0442,0.2337,0.4817
-PGA Hero World Challenge 2026,pga,Albany GC,2.94,Tiger Woods ,0.59,0.042,0.2251,0.4709
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Jayden Schaper,1.11,0.0147,0.0644,0.1198
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Dean Burmester,0.99,0.0132,0.0588,0.1098
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Casey Jarvis,0.76,0.0122,0.0555,0.1052
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Kieran Vincent,0.94,0.0126,0.0591,0.111
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Antoine Rozner,0.79,0.0122,0.0564,0.1044
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Martin Couvra,0.63,0.0115,0.051,0.0987
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Hennie Du Plessis,0.69,0.0117,0.0547,0.1016
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Branden Grace,0.58,0.0118,0.0517,0.0984
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Tom Vaillant,0.64,0.0121,0.0534,0.1002
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Nathan Kimsey,0.74,0.0124,0.053,0.1008
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Calum Hill,0.83,0.012,0.0569,0.107
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Angel Hidalgo,0.44,0.0101,0.0473,0.093
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Laurie Canter,0.64,0.0113,0.0538,0.1009
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Gregorio De Leo,0.52,0.0111,0.0529,0.0984
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Alejandro Del Rey,0.52,0.0113,0.0534,0.1014
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Joakim Lagergren,0.58,0.0118,0.0526,0.1007
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Brandon Stone,0.48,0.0114,0.0496,0.0945
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Jorge Campillo,0.46,0.0114,0.0492,0.094
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Christiaan Burke,0.16,0.0104,0.0445,0.0851
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Bubba Watson,0.57,0.0099,0.0536,0.0981
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Freddy Schott,0.39,0.0086,0.0456,0.0901
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Romain Langasque,0.4,0.0095,0.0469,0.0904
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Adrian Otaegui,0.3,0.0099,0.046,0.0887
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Julien Guerrier,0.48,0.0108,0.0489,0.0938
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Todd Clements,0.47,0.0117,0.0502,0.0951
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Pablo Ereno,0.26,0.0092,0.0441,0.0864
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Guido Migliozzi,0.32,0.0095,0.044,0.0881
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Ashun Wu,0.29,0.0099,0.0448,0.0842
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Eddie Pepperell,0.3,0.0105,0.045,0.0874
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Wilco Nienaber,0.18,0.0097,0.0451,0.084
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Andreas Halvorsen,0.23,0.0094,0.0447,0.0868
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Wenyi Ding,0.24,0.0076,0.042,0.0837
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Scott Jamieson,0.03,0.0083,0.0425,0.0817
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Niklas Lemke,0.13,0.0081,0.0422,0.0823
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Jaco Ahlers,0.14,0.0096,0.0422,0.0831
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Manuel Elvira,0.18,0.0093,0.0437,0.084
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Marcus Helligkilde,0.27,0.0091,0.046,0.0869
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Grant Forrest,0.1,0.0086,0.0415,0.0826
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,John Parry,0.27,0.0085,0.0438,0.0854
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Anirban Lahiri,0.24,0.01,0.0459,0.0889
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Cameron John,0.14,0.0084,0.0411,0.0799
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Oihan Guillamoundeguy,0.15,0.0094,0.042,0.0833
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Maximilian Steinlechner,0.19,0.009,0.0433,0.0872
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Daniel van Tonder,0.18,0.0101,0.0448,0.0844
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Kieron Van Wyk,0.09,0.0096,0.0426,0.0836
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Marcus Kinhult,0.07,0.0094,0.0407,0.081
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Edoardo Molinari,0.05,0.0075,0.0394,0.0792
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Sebastian Soderberg,0.02,0.0076,0.0417,0.0812
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Jason Scrivener,-0.01,0.0088,0.0397,0.0781
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Jack Davidson,-0.07,0.0082,0.0401,0.0782
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Yanhan Zhou,0.0,0.0084,0.0424,0.0829
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Julien Sale,-0.35,0.0066,0.0339,0.0697
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Adrien Saddier,-0.14,0.0072,0.0372,0.0741
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Louis Albertse,-0.25,0.0078,0.0379,0.0732
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Jens Dantorp,-0.19,0.0077,0.0359,0.0718
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,David Ravetto,-0.09,0.0071,0.0398,0.0795
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Bryce Easton,-0.1,0.0079,0.0383,0.0779
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Alexander Levy,-0.11,0.0074,0.038,0.0763
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Jannik De Bruyn,-0.31,0.007,0.0374,0.0712
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Ben Schmidt,-0.15,0.0072,0.0362,0.0752
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Tom Lewis,-0.16,0.0072,0.0373,0.072
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Jack Senior,-0.34,0.007,0.034,0.0688
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Michael Hollick,-0.28,0.0067,0.0323,0.0661
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Samuel SIMPSON,-0.31,0.0071,0.0341,0.0696
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Renato Paratore,-0.38,0.006,0.0329,0.0669
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Daniel Rodrigues,-0.19,0.0075,0.0372,0.0732
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Quim Vidal,-0.4,0.0064,0.0346,0.069
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Ivan Cantero,-0.43,0.0068,0.0333,0.0664
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Jaco Prinsloo,-0.36,0.0062,0.034,0.0689
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Hamish Brown,-0.46,0.0071,0.0327,0.068
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Marc Warren,-0.55,0.0064,0.0328,0.0649
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Pablo Larrazabal,-0.43,0.0068,0.0344,0.0676
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Justin Walters,-0.47,0.0059,0.031,0.0641
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,David Horsey,-0.49,0.0053,0.031,0.0649
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Ryan Lumsden,-0.52,0.0063,0.0331,0.066
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Keenan Davidse,-0.52,0.0061,0.0317,0.0633
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,George Coetzee,-0.41,0.007,0.0346,0.0681
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Rocco Repetto Taylor,-0.68,0.0064,0.0303,0.0612
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Deon Germishuys,-0.5,0.0059,0.031,0.0635
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Jordan Gumberg,-0.61,0.0063,0.0327,0.0634
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Pedro Figueiredo,-0.71,0.0052,0.0288,0.0601
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Oliver Bekker,-0.62,0.0054,0.0305,0.0624
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Albin Bergstrom,-0.64,0.0057,0.0307,0.0626
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Sebastian Friedrichsen,-0.56,0.0066,0.0328,0.0646
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Luca Filippi,-0.67,0.006,0.0283,0.0593
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Robin Williams,-0.69,0.0063,0.0309,0.0623
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Herman Loubser,-0.95,0.0048,0.0263,0.0554
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Adam Blomme,-0.97,0.0045,0.0259,0.0518
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Pieter Moolman,-0.78,0.0056,0.0289,0.059
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Benjamin Follett-Smith,-0.81,0.0048,0.0274,0.059
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Zander Lombard,-0.65,0.0064,0.0317,0.0628
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Nikhil Rama,-0.9,0.0047,0.0261,0.0562
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Travis Smyth,-0.91,0.004,0.0264,0.0552
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Jonathan Broomhead,-0.87,0.0057,0.0281,0.0581
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Lyle Rowe,-0.89,0.0052,0.0266,0.0559
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Malcolm Mitchell,-1.0,0.0049,0.0262,0.0528
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Jason Roets,-0.91,0.0048,0.0265,0.0552
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Jacques Blaauw,-1.0,0.0042,0.0251,0.0528
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Martin Vorster,-1.12,0.004,0.0228,0.0481
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Austin Bautista,-0.91,0.0043,0.0264,0.0542
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Altin van der Merwe,-1.31,0.0039,0.0219,0.0459
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Ryan Van Velzen,-1.22,0.0047,0.0236,0.0504
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Michael La Sasso,-1.26,0.0041,0.0241,0.0491
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Estiaan Conradie,-1.16,0.0046,0.0232,0.0475
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Keagan Thomas,-1.32,0.0039,0.0217,0.0475
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Kyle Barker,-1.26,0.0044,0.0227,0.0472
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Agustin Errazuriz,-1.65,0.0033,0.0188,0.0414
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Adam Wallin,-1.65,0.0032,0.0184,0.0413
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Charlie Forster,-1.65,0.004,0.0199,0.0413
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Benjamin Kedochim,-1.65,0.0031,0.0178,0.0388
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Ben Van Wyk,-1.65,0.0034,0.0189,0.0398
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Allen John,-1.65,0.0032,0.0182,0.0404
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Graham van der Merwe,-1.65,0.0034,0.0182,0.0387
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Eliot Baker,-1.65,0.0034,0.0189,0.0413
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Cole Stevens,-1.65,0.0029,0.0203,0.042
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Vuyisani Makama,-1.65,0.0038,0.0199,0.0415
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Peter Finch,-1.65,0.0029,0.0179,0.0374
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Joe Sullivan,-1.65,0.004,0.021,0.043
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Daniel Cronje,-1.65,0.0033,0.0191,0.0415
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,David Nyfjall,-1.65,0.0032,0.0181,0.04
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Jansen Preston,-1.65,0.0035,0.0206,0.0438
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Kristian Hjort Bressum,-1.65,0.0032,0.0189,0.0399
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Jose Luis Ballester,-1.65,0.0032,0.0188,0.0403
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Khanya Mkhize,-1.65,0.003,0.0182,0.0401
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Tyran Snyders,-1.65,0.003,0.0185,0.0397
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Warwick Purchase,-1.65,0.0035,0.019,0.0417
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Stuart Krog,-1.65,0.0034,0.0194,0.0412
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Stals Swart,-1.65,0.0035,0.0182,0.0404
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Paul Beauvy,-1.65,0.0037,0.0189,0.0412
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Simon du Plooy,-1.65,0.0039,0.0198,0.0411
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Shaydon Johnson,-1.65,0.0027,0.0174,0.0386
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Pierre Viallaneix,-1.65,0.0036,0.0193,0.0418
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Malan Potgieter,-1.65,0.0038,0.0205,0.043
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Maxence Giboudot,-1.65,0.0034,0.0197,0.0412
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Matteo Cristoni,-1.65,0.0037,0.0192,0.0407
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Saptak Talwar,-1.69,0.0024,0.0185,0.0409
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Mj Viljoen,-1.47,0.0033,0.0207,0.0429
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Luke Jerling,-1.48,0.0031,0.02,0.0438
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Philipp Katich,-1.58,0.0041,0.0216,0.0451
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Hennie Otto,-1.62,0.0032,0.0185,0.041
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Ockie Strydom,-1.59,0.0036,0.0202,0.0429
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Martin Rohwer,-1.67,0.0041,0.0198,0.0409
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Haydn Porteous,-1.78,0.0036,0.0167,0.036
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,James Mack,-1.65,0.0032,0.018,0.0394
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Luis Carrera,-1.85,0.0033,0.0162,0.0365
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Trevor Fisher Jnr,-1.65,0.004,0.021,0.0424
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Dylan Naidoo,-1.89,0.0029,0.0166,0.0364
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Jean-Paul Strydom,-2.0,0.0025,0.0163,0.0359
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Stephen Ferreira,-2.21,0.0025,0.0147,0.033
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Jordan Burnand,-2.41,0.0019,0.0131,0.0291
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Kyle DE BEER,-2.78,0.0017,0.0096,0.0228
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Toto Thimba Jnr,-1.65,0.0032,0.0177,0.0399
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Michael Feuerstein,-3.26,0.0013,0.009,0.0202
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Gerhard Pepler,-3.18,0.0016,0.0095,0.0218
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Pierre Pellegrin,-3.81,0.001,0.0068,0.0157
+DPW Tour Mauritius Open 2026,eur,Four Seasons Golf Club at Anahita,2.94,Jacquin Hess,-3.86,0.0011,0.0059,0.0147

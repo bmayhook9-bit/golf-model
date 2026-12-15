@@ -1,8 +1,8 @@
-# Golf shortlist - 2026-12-08
+# Golf shortlist - 2026-12-15
 
-Prices: `prices_20261208T0043.csv` (22h old) · ISN model: `2026-11-16_rsm-classic.csv`
+Prices: `prices_20261208T0043.csv` (177h old) · ISN model: `2026-11-16_rsm-classic.csv`
 
-**Warning: prices are 22 hours old** - the Mac snapshot probably didn't run. Check prices before betting.
+**Warning: prices are 177 hours old** - the Mac snapshot probably didn't run. Check prices before betting.
 
 ## DPW Tour Mauritius Open 2026
 
@@ -25,11 +25,11 @@ Prices: `prices_20261208T0043.csv` (22h old) · ISN model: `2026-11-16_rsm-class
 | 8 | Branden Grace | 2.4% | 42.4 | 9% | 34.0 | 42 / MC / 20 | class (rating), top 5s in last 5 |
 | 9 | Tom Vaillant | 2.3% | 43.7 | 10% | 48.0 | 51 / 23 / 20 | class (rating), top 5s in last 5 |
 | 10 | Nathan Kimsey | 2.3% | 44.2 | 10% | 42.0 | 9 / 54 / 23 | class (rating) |
-| 11 | Calum Hill | 2.2% | 44.6 | 9% | 48.0 | 11 / 33 / MC | class (rating) |
+| 11 | Calum Hill | 2.2% | 44.7 | 9% | 48.0 | 11 / 33 / MC | class (rating) |
 | 12 | Angel Hidalgo | 1.9% | 51.8 | 10% | 46.0 | 49 / 22 / 34 | class (rating), top 5s in last 5 |
-| 13 | Laurie Canter | 1.9% | 53.5 | 8% | 38.0 | 13 / MC / MC | class (rating) |
+| 13 | Laurie Canter | 1.9% | 53.6 | 8% | 38.0 | 13 / MC / MC | class (rating) |
 | 14 | Gregorio De Leo | 1.8% | 55.8 | 9% | 42.0 | 47 / 38 / 21 | class (rating), top 5s in last 5, form trending up |
-| 15 | Alejandro Del Rey | 1.8% | 56.4 | 8% | 60.0 | 43 / 16 / 26 | class (rating) |
+| 15 | Alejandro Del Rey | 1.8% | 56.5 | 8% | 60.0 | 43 / 16 / 26 | class (rating) |
 
 ## Target prices - 2026-11-16_rsm-classic.csv
 
@@ -45,7 +45,7 @@ Check bookmaker prices against these. Back only at or above the target (ISN fair
 | 6 | Maverick McNealy | 42.4 | 50.8 | - | 15 / 59 / MC |  |
 | 7 | Blades Brown | 45.1 | 54.2 | - | MC / 4 / 1 |  |
 | 8 | J.T. Poston | 45.1 | 54.2 | - | 21 / 5 / 22 |  |
-| 9 | Chris Kirk | 45.4 | 54.5 | - | 57 / MC / 12 |  |
+| 9 | Chris Kirk | 45.4 | 54.5 | - | MC / 57 / MC |  |
 | 10 | Jackson Koivun | 46.3 | 55.5 | - | 5 / MC / 21 |  |
 | 11 | Austin Smotherman | 47.6 | 57.1 | - | MC / 7 / 1 |  |
 | 12 | Mac Meissner | 51.0 | 61.2 | - | MC / 10 / 48 |  |
@@ -67,7 +67,7 @@ Check bookmaker prices against these. Back only at or above the target (ISN fair
 
 | Event | Winner | Betfair close | Market rank | Model rank | Last 5 | Build-up |
 |---|---|---|---|---|---|---|
-| Hero World Challenge | Scottie Scheffler | - | - | 1 | 1 / 12 / 1 / 2 / 4 | won in last 3, 4 top 5s in last 5, contended in last 3, first start after break, strong course history |
+| PGA Tour Q-School presented by Korn Ferry | Rico Hoey | - | - | 12 | MC / MC / 21 / MC / 52 | course debut, 3 MCs in last 5 |
 
 Full season: `reports/winner_case_studies.md`
 

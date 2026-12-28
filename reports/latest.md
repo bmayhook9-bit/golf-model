@@ -1,8 +1,8 @@
-# Golf shortlist - 2026-12-16
+# Golf shortlist - 2026-12-28
 
-Prices: `prices_20261208T0043.csv` (197h old) · ISN model: `2026-11-16_rsm-classic.csv`
+Prices: `prices_20261208T0043.csv` (501h old) · ISN model: `2026-11-16_rsm-classic.csv`
 
-**Warning: prices are 197 hours old** - the Mac snapshot probably didn't run. Check prices before betting.
+**Warning: prices are 501 hours old** - the Mac snapshot probably didn't run. Check prices before betting.
 
 ## DPW Tour Mauritius Open 2026
 
@@ -62,14 +62,6 @@ Check bookmaker prices against these. Back only at or above the target (ISN fair
 | 23 | Harris English | 72.4 | 86.9 | - | 7 / 42 / MC |  |
 | 24 | Pierceson Coody | 73.8 | 88.5 | - | 27 / 18 / 33 |  |
 | 25 | Kristoffer Ventura | 73.8 | 88.5 | - | 45 / 10 / 50 |  |
-
-## Last week's winners: how they arrived
-
-| Event | Winner | Betfair close | Market rank | Model rank | Last 5 | Build-up |
-|---|---|---|---|---|---|---|
-| PGA Tour Q-School presented by Korn Ferry | Rico Hoey | - | - | 12 | MC / MC / 21 / MC / 52 | course debut, 3 MCs in last 5 |
-
-Full season: `reports/winner_case_studies.md`
 
 ---
 Log any bet you place in `bets/log.csv` (date, event, player, market, price, stake, book). Closing prices and results fill in automatically.
